@@ -11,7 +11,12 @@ public class MusicLibrary {
 
     // Adding the song OBJECT, not the title
     public void addSong(Song song){
-        songs.add(song);
+        if(songs.contains(song)){
+            System.out.println("This library already contains the song: " + song.getTitle());
+        }
+        else{
+            songs.add(song);
+        }
     }
 
     public void removeSong(Song song){
@@ -22,7 +27,12 @@ public class MusicLibrary {
     }
 
     public void addPlaylist(Playlist playlist){
-        playlists.add(playlist);
+        if(playlists.contains(playlist)){
+            System.out.println("This library already contains this playlist: " + playlist.getName());
+        }
+        else{
+            playlists.add(playlist);
+        }
     }
 
     public void removePlaylist(Playlist playlist){

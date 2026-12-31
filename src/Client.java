@@ -81,6 +81,7 @@ public class Client {
         library.displaySongs();
 
         kimboPlaylist.addSong(song1);
-
+        library.addSong(song1);
+        library.addPlaylist(kimboPlaylist);
     }
 }
